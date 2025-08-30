@@ -1,1 +1,2 @@
-pytest
+flask==2.2.5
+requests==2.18.4   # vulnerable version (for SCA testing)
